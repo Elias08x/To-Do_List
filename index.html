@@ -1,0 +1,18 @@
+<!DOCTYPE html> <!--Deklarerer dokumenttypen og HTML-versjonen-->
+<html lang="en"> <!--Setter språket til engelsk-->
+<head>
+    <meta charset="UTF-8"> <!--Setter tegnsettet til UTF-8-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Gjør siden responsiv på alle enheter ved å sette visningsområdet til enhetens bredde og initial skala til 1 altså 100%. <meta name = "viewport" trengs for å aktivere denne styringen.-->
+    <title>Min To-Do List</title> <!--Tittelen på siden (vises i nettleserfanen)-->
+    <link rel="stylesheet" href="styles.css"> <!--Lenker til den eksterne CSS-filen for styling-->
+</html>
+<body>
+    <div class="container"> <!--En beholder-div for layout og styling-->
+        <h1>Min To-Do List</h1> <!--Hovedoverskriften som vises på siden-->
+        <input type="text" id="taskInput" placeholder="Legg til ny oppgave..."> <!--Input-felt for å skrive inn nye ting--->
+        <button id ="addTaskBtn">Legg til</button> <!--Knapp for å legge til den nye tingen-->
+        <ul id="taskList"></ul> <!--Uordnet liste der oppgaver vises. Hver gang du legger til en ny oppgave med JavaScript, blir den lagt til som et <li>-element (list item) inni <ul>. Dette gir en strukturert og oversiktlig måte å vise flere oppgaver på-->
+    </div>
+    <script src="script.js"></script> <!--Lenker til JavaScript-filen som legger til funksjonalitet-->
+</body>
+</html> <!--Avslutter HTML-dokumentet-->

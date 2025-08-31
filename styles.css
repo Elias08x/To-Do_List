@@ -1,0 +1,79 @@
+.container {  /* bruker . forran container siden det er en class */
+    background: #fff;
+    max-width: 500px;
+    margin: 60px auto; /* Auto sentrerer conteineren */
+    padding: 30px 25px 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #555;
+    margin: 0;
+    padding: 0;
+}
+#addTaskBtn { /* bruker # forran addTaskBtn siden det er en id */
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+#addTaskBtn:hover {
+    background: #218838;
+}
+#typeTask {
+    width: calc(100% - 100px); /* Juster bredden for å ta hensyn til knappen */
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Inkluder padding og border i elementets totale bredde */
+}
+.removeBtn { /* Bruker class for removeBtn */
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer; /* Endre til pointer for bedre UX */
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 10px;
+    align-self: center;
+}
+.removeBtn:hover {
+    background: #c82333;
+}
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+#taskList li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex; /* Bruk flexbox for å plassere tekst og knapp på samme linje */
+    justify-content: space-between; /* Plasser elementene på hver sin side */
+    align-items: center; /* Sentrer innholdet vertikalt */
+}
+#taskList li:nth-child(odd) { /* Annenhver oppgave får en litt annen bakgrunnsfarge */
+    background: #e9e9e9;
+}
+h1 {
+    text-align: center;
+    color: #333;
+}
+#taskInput {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 16px;
+    margin-right: 5px;
+    box-sizing: border-box;
+}
